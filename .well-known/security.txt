@@ -1,0 +1,4 @@
+Contact: mailto:patrick@forthedaring.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, de
+Canonical: https://www.forthedaring.com/.well-known/security.txt
